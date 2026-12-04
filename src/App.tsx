@@ -3,7 +3,6 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Stage from './components/Stage/Stage';
 import Repertoire from './components/Repertoire';
-import Events from './components/Events';
 import Gallery from './components/Gallery';
 import JoinForm from './components/JoinForm';
 import Footer from './components/Footer';
@@ -25,7 +24,6 @@ export default function App() {
         <Stage i18n={i18n} />
         <Repertoire t={t} isAr={isRtl} />
         <OrnamentDivider />
-        <Events t={t} lang={lang} />
         <Gallery t={t} />
         <JoinForm t={t} />
       </main>

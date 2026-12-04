@@ -8,7 +8,6 @@ const sections = [
   { id: 'about', key: 'navAbout' },
   { id: 'stage', key: 'navStage' },
   { id: 'repertoire', key: 'navRepertoire' },
-  { id: 'concerts', key: 'navConcerts' },
   { id: 'gallery', key: 'navGallery' },
   { id: 'join', key: 'navJoin' },
 ] as const;

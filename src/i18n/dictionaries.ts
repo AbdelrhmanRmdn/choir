@@ -8,7 +8,6 @@ export interface Dict {
   navAbout: string;
   navStage: string;
   navRepertoire: string;
-  navConcerts: string;
   navGallery: string;
   navJoin: string;
   langToggle: string;
@@ -59,13 +58,6 @@ export interface Dict {
   eraPatrioticFolk: string;
   repSongs: string;
   repComposer: string;
-  evHeading: string;
-  evSubheading: string;
-  evUpcoming: string;
-  evPast: string;
-  evDetails: string;
-  evSoldOut: string;
-  evTimePrefix: string;
   galHeading: string;
   galSubheading: string;
   joinHeading: string;

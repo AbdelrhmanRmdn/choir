@@ -3,7 +3,7 @@
 ## Product intent & audience
 
 - Bilingual (Arabic/English) choir website.
-- Sections: events, members (stage view), repertoire, photo gallery, join form.
+- Sections: members (stage view), repertoire, photo gallery, join form.
 - Audience: choir members and visitors; join form suggests recruitment goal.
 
 ## Brand personality & voice
@@ -20,10 +20,10 @@
 - Project restored from uploaded archive; nested `project/` folder was flattened to repo root so the app runs correctly.
 - Missing `package.json` error resolved; dependencies installed.
 - Typecheck and production build both pass — codebase is healthy baseline.
+- Concerts & Events section (الحفلات والمناسبات) fully removed per user request: page section, nav links (desktop + mobile), and component files all deleted; build verified passing. Remaining sections: story, stage, repertoire, gallery, join form.
 
 ## Open questions & assumptions
 
-- No `.bolt/prompt` instructions present yet.
 - Hosting/deployment target unknown.
-- Content source for events/repertoire/gallery (hardcoded vs. CMS/API) not yet determined.
+- Content source for repertoire/gallery (hardcoded vs. CMS/API) not yet determined.
 - Default language and switching behavior (default AR vs. EN) not yet confirmed.
